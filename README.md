@@ -16,7 +16,7 @@ A personal expense tracker for iOS and Android, built with Expo. Everything stay
 - **Expo** with **expo-router** (tabs and modal routes) and **TypeScript**
 - **Zustand** with persist middleware on AsyncStorage for local storage
 - **react-hook-form** + **zod** for form validation
-- **react-native-svg** for hand-built pie and bar charts, **Reanimated** for motion
+- **react-native-svg** for hand-built pie and bar charts
 - **react-native-keyboard-controller** for keyboard-aware forms, **HugeIcons** for icons
 
 ## Architecture
